@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controladordelogin.RegisterController">
+   <children>
+      <SplitPane dividerPositions="0.3880347593582887" prefHeight="500.0" prefWidth="700.0">
+        <items>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="398.0" prefWidth="205.0" style="-fx-background-color: #ffff;">
+               <children>
+                  <Button layoutX="78.0" layoutY="308.0" mnemonicParsing="false" onAction="#onSelectAvatar" text="Seleccionar avatar" />
+                  <ImageView fx:id="avatarPreview" fitHeight="150.0" fitWidth="200.0" layoutX="34.0" layoutY="137.0" pickOnBounds="true" preserveRatio="true" />
+               </children></AnchorPane>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0" style="-fx-background-color: #B85C38;" stylesheets="@../resources/stilos.css">
+               <children>
+                  <Button layoutX="309.0" layoutY="14.0" mnemonicParsing="false" onAction="#goToRegister" style="-fx-text-fill: white; -fx-background-color: #3498bd; -fx-background-radius: 0 100 100 0;" text="Registrarse" />
+                  <Button layoutX="223.0" layoutY="14.0" mnemonicParsing="false" onAction="#goToLogin" style="-fx-background-color: #8888; -fx-text-fill: white; -fx-background-radius: 100 0 0 100;" text="Iniciar sesion" />
+                  <Text fill="#888888" layoutX="8.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-opacity: 0.4; -fx-font-weight: normal;" text="INICIAR SESION">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Text>
+                  <Text fill="WHITE" layoutX="239.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="REGISTRARSE" underline="true">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Text>
+                  <Text fill="#888888" layoutX="204.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-opacity: 0.4;" text="O" wrappingWidth="15.6038818359375">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Text>
+                  <Label layoutX="32.0" layoutY="291.0" text="CONTRASEÑA" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <PasswordField fx:id="contraseñaField1" layoutX="31.0" layoutY="320.0" prefHeight="26.0" prefWidth="113.0" style="-fx-background-color: #CC7722; -fx-text-fill: BLACK;" />
+                  <Line endX="3.6000213623046875" endY="0.4000244140625" layoutX="140.0" layoutY="346.0" startX="-110.00001525878906" startY="0.4000244140625" style="-fx-stroke: #3498db;" />
+                  <Button layoutX="296.0" layoutY="444.0" mnemonicParsing="false" onAction="#onRegister" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-background-radius: 100 100 100 100;" text="Registrarse" />
+                  <TextField fx:id="usuarioField1" layoutX="32.0" layoutY="155.0" prefHeight="26.0" prefWidth="163.0" style="-fx-background-color: #CC7722; -fx-text-fill: BLACK;" />
+                  <Label layoutX="33.0" layoutY="133.0" text="USUARIO" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Line endX="41.20001220703125" endY="0.4000091552734375" layoutX="154.0" layoutY="181.0" startX="-122.00001525878906" startY="0.4000091552734375" style="-fx-stroke: #3498db;" />
+                  <Label layoutX="232.0" layoutY="216.0" text="CORREO" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="33.0" layoutY="216.0" prefHeight="22.0" prefWidth="164.0" text="FECHA DE NACIMIENTO" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Line endX="41.19999694824219" endY="0.4000244140625" layoutX="154.0" layoutY="264.0" startX="-122.00001525878906" startY="0.4000244140625" style="-fx-stroke: #3498db;" />
+                  <Line endX="31.20001220703125" endY="0.4000244140625" layoutX="364.0" layoutY="264.0" startX="-132.00001525878906" startY="0.4000244140625" style="-fx-stroke: #3498db;" />
+                  <Label layoutX="184.0" layoutY="291.0" text="REPETIR CONTRASEÑA" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <PasswordField fx:id="contraseñaField2" layoutX="184.0" layoutY="320.0" prefHeight="26.0" prefWidth="163.0" style="-fx-background-color: #CC7722; -fx-text-fill: BLACK;" />
+                  <Line endX="55.20001220703125" endY="0.400054931640625" layoutX="292.0" layoutY="345.0" startX="-110.00001525878906" startY="0.4000244140625" style="-fx-stroke: #3498db;" />
+                  <Label fx:id="mensajeLabel1" layoutX="30.0" layoutY="379.0" style="-fx-opacity: 0.0;" text="Label" />
+                  <TextField fx:id="correoField" layoutX="230.0" layoutY="236.0" prefHeight="26.0" prefWidth="167.0" style="-fx-background-color: #CC7722; -fx-text-fill: BLACK;" />
+                  <DatePicker fx:id="birthField" layoutX="35.0" layoutY="236.0" prefHeight="26.0" prefWidth="163.0" />
+               </children>
+            </AnchorPane>
+        </items>
+      </SplitPane>
+   </children>
+</AnchorPane>
